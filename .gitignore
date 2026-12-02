@@ -1,0 +1,12 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local SQLite index database
+*.db
+*.sqlite
+*.sqlite3
+
+# Machine-specific VS Code paths (setup is documented in README.md)
+.vscode/
